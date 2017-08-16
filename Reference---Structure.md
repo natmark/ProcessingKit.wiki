@@ -10,6 +10,8 @@ func setup() {
 ### Description
 The setup() function is run once, when the program starts. It's used to define initial enviroment properties such as screen size and to load media such as images and fonts as the program starts. There can only be one setup() function for each program and it shouldn't be called again after its initial execution.
 
+------
+
 ## `draw()`
 ### Examples
 ```
@@ -38,6 +40,8 @@ func fingerTapped() {
 ```
 ### Description
 By default, Processing loops through draw() continuously, executing the code within it. However, the draw() loop may be stopped by calling noLoop(). In that case, the draw() loop can be resumed with loop().
+
+------
 
 ## `noLoop()`
 ### Example
