@@ -7,6 +7,8 @@
 - [noFill()](https://github.com/natmark/ProcessingKit/wiki/Color#nofill)
 - [noStroke()](https://github.com/natmark/ProcessingKit/wiki/Color#nostroke)
 
+---
+
 ### `background(_ color: UIColor)`
 ### `background(_ r: CGFloat, _ g: CGFloat, _ b: CGFloat, _ a: CGFloat = 255)`
 ### Available
