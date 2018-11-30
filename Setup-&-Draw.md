@@ -1,6 +1,10 @@
 # Setup & Draw
+- [func setup()](https://github.com/natmark/ProcessingKit/wiki/Setup-&-Draw#setup)
+- [func draw()](https://github.com/natmark/ProcessingKit/wiki/Setup-&-Draw#draw)
 
-### `setup()`
+---
+
+### `func setup()`
 ### Available
 iOS, OSX
 ### Examples
@@ -14,7 +18,7 @@ The setup() function is run once, when the view instantiated. It's used to defin
 
 ------
 
-### `draw()`
+### `func draw()`
 ### Available
 iOS, OSX
 ### Examples
