@@ -5,6 +5,8 @@
 - [width](https://github.com/natmark/ProcessingKit/wiki/Frame#width-cgfloat)
 - [height](https://github.com/natmark/ProcessingKit/wiki/Frame#height-cgfloat)
 
+---
+
 ### `frameRate: CGFloat`
 ### Available
 iOS, OSX
