@@ -73,9 +73,72 @@ Pods                          ProcessingKitWiki.xcworkspace
 
 ## ProcessingKitを使って、図形を描画する
 Xcodeの File->New->File から新規のSwiftファイルを生成します。
+
 <img src="https://user-images.githubusercontent.com/8342213/49273812-84dcf380-f4b9-11e8-9a16-90413e4becc8.png" width="50%">
 
+`ProcessingKit` をimportして、`ProcessingView` を継承したクラスを作成します。
+
 ```Swift
+import ProcessingKit
 
-
+class SampleView: ProcessingView {
+}
 ```
+
+作成したクラスに `setup()` メソッド と `draw()` メソッドを実装します
+
+```Swift
+import ProcessingKit
+
+class SampleView: ProcessingView {
+  func setup() {
+    // setupにはViewの生成時に1度だけ実行させる処理を書きます
+  }
+  
+  func draw() {
+    // drawには毎フレーム実行させる処理を書きます
+  }
+}
+```
+
+半径50の赤色の円を(x: 100, y: 100)に描画します
+```Swift
+import ProcessingKit
+
+class SampleView: ProcessingView {
+    func setup() {
+        fill(255, 0, 0)
+        ellipse(100, 100, 50, 50)
+    }
+    func draw() {
+
+    }
+}
+```
+
+作成した`SampleView`を画面に表示します。`ViewController.swift`を開いて
+
+```Swift
+import UIKit
+
+class ViewController: UIViewController {
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        // Do any additional setup after loading the view, typically from a nib.
+
+        let sampleView = SampleView(frame: self.view.frame) //この行を追加
+        self.view.addSubview(sampleView) //この行を追加
+    }
+
+
+}
+```
+上記のように、`sampleView` のインスタンスを生成して`addSubView`します。
+
+## iOSプロジェクトを実行する
+XcodeからProduct->Runすると、アプリを実行できます。
+
+<img src="https://user-images.githubusercontent.com/8342213/49275329-57467900-f4be-11e8-9fc1-c6103e5175bc.png" width="30%">
+
+(x:100, y:100) の地点に半径50の赤い円が表示できました。
