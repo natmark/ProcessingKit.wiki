@@ -5,6 +5,8 @@
 - [TAU](https://github.com/natmark/ProcessingKit/wiki/Constants#tau-cgfloat)
 - [TWO_PI](https://github.com/natmark/ProcessingKit/wiki/Constants#two_pi-cgfloat)
 
+---
+
 ### `HALF_PI: CGFloat`
 ### Available
 iOS, OSX
