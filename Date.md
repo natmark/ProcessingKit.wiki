@@ -7,6 +7,8 @@
 - [month()](https://github.com/natmark/ProcessingKit/wiki/Date#month---int-)
 - [year()](https://github.com/natmark/ProcessingKit/wiki/Date#year---int-)
 
+---
+
 ### `millis() -> Int `
 ### Available
 iOS, OSX
