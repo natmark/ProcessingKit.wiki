@@ -73,3 +73,27 @@ line(20, 70, 80, 70)
 ### Description
 
 ---
+
+### `noFill()`
+### Available
+iOS, OSX
+### Examples
+```swift
+noFill()
+```
+
+### Description
+Disables filling geometry
+
+---
+
+### `noStroke()`
+### Available
+iOS, OSX
+### Examples
+```swift
+noStroke()
+```
+
+### Description
+Disables drawing the stroke (outline)
