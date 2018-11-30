@@ -1,8 +1,10 @@
 # Setup & Draw
 
 ## `setup()`
+### Available
+iOS, OSX
 ### Examples
-```
+```swift
 func setup() {
   // setup() runs once
 }
@@ -13,8 +15,10 @@ The setup() function is run once, when the view instantiated. It's used to defin
 ------
 
 ## `draw()`
+### Available
+iOS, OSX
 ### Examples
-```
+```swift
 func draw() {
   // Loops forever, until stopped 
 }
