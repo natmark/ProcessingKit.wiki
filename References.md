@@ -5,6 +5,7 @@
 - [Date](https://github.com/natmark/ProcessingKit/wiki/Date)
 - [Frame](https://github.com/natmark/ProcessingKit/wiki/Frame)
 - [Gesture](https://github.com/natmark/ProcessingKit/wiki/Gesture)
+- [Image](https://github.com/natmark/ProcessingKit/wiki/Image)
 - [Loop](https://github.com/natmark/ProcessingKit/wiki/Loop)
 - [Shape](https://github.com/natmark/ProcessingKit/wiki/Shape)
 - [Text](https://github.com/natmark/ProcessingKit/wiki/Text)
