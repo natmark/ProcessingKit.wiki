@@ -131,3 +131,16 @@ bezier(85, 20, 10, 10, 90, 90, 15, 80)
 Draws a Bezier curve.
 
 ------
+
+### `radians(_ degrees: CGFloat) -> CGFloat`
+### Available
+iOS, OSX
+### Examples
+```swift
+let deg = 45
+let rad = radians(deg)
+```
+### Description
+Converts a degree measurement to its corresponding value in radians.
+
+------
