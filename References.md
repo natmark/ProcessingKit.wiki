@@ -1,4 +1,5 @@
 ## References
+- [Setup & Draw](https://github.com/natmark/ProcessingKit/wiki/Setup-&-Draw)
 - [Color](https://github.com/natmark/ProcessingKit/wiki/Color)
 - [Constants](https://github.com/natmark/ProcessingKit/wiki/Constants)
 - [Date](https://github.com/natmark/ProcessingKit/wiki/Date)
