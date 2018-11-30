@@ -1,6 +1,6 @@
 # Setup & Draw
 
-## `setup()`
+### `setup()`
 ### Available
 iOS, OSX
 ### Examples
@@ -14,7 +14,7 @@ The setup() function is run once, when the view instantiated. It's used to defin
 
 ------
 
-## `draw()`
+### `draw()`
 ### Available
 iOS, OSX
 ### Examples
