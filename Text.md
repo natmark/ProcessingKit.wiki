@@ -1,9 +1,9 @@
 # Text
-- [text()]()
-- [textWidth()]()
-- [textSize()]()
-- [textFont()]()
-- [textAlign()]()
+- [text()](https://github.com/natmark/ProcessingKit/wiki/Text#text_-str-string-_-x-cgfloat-_-y-cgfloat)
+- [textWidth()](https://github.com/natmark/ProcessingKit/wiki/Text#textwidth_-str-string---cgfloat)
+- [textSize()](https://github.com/natmark/ProcessingKit/wiki/Text#textsize_-size-cgfloat)
+- [textFont()](https://github.com/natmark/ProcessingKit/wiki/Text#textfont_-font-uifont)
+- [textAlign()](https://github.com/natmark/ProcessingKit/wiki/Text#textalign_-allignx-nstextalignment)
 
 ---
 
