@@ -133,31 +133,195 @@ func draw() {
 
 ### `func didTap()`
 ### Available
-OSX
+iOS
 ### Examples
 ```swift
-func draw() {
-    if mousePressed {
-        ellipse(mouseX, mouseY, 10, 10)
-    }
+func didTap() {
+    // Called when tapped
 }
 ```
 ### Description
 
 ------
 
-- [didTap()]()
-- [didRelease()]()
-- [didDrag()]()
-- [didSwipe()]()
-- [didPinch()]()
-- [didRotate()]()
-- [didLongPress()]()
-- [didClick()]()
-- [didRelease()]()
-- [didDrag()]()
-- [didMove()]()
-- [didMagnify()]()
-- [didRotate()]()
-- [didPress()]()
-- [didScroll()]()
+### `func didRelease()`
+### Available
+iOS
+### Examples
+```swift
+func didTap() {
+    // Called when release
+}
+```
+### Description
+
+------
+
+### `func didDrag()`
+### Available
+iOS
+### Examples
+```swift
+func didDrag() {
+    // Called when dragged
+}
+```
+### Description
+
+------
+
+### `func didSwipe(direction: UISwipeGestureRecognizer.Direction)`
+### Available
+iOS
+### Examples
+```swift
+func didSwipe(direction: UISwipeGestureRecognizer.Direction) {
+    // Called when swiped
+}
+```
+### Description
+
+------
+
+### `func didPinch(scale: CGFloat, velocity: CGFloat)`
+### Available
+iOS
+### Examples
+```swift
+func didPinch(scale: CGFloat, velocity: CGFloat) {
+    // Called when pinched
+}
+```
+### Description
+
+------
+
+### `func didRotate(rotation: CGFloat, velocity: CGFloat)`
+### Available
+iOS
+### Examples
+```swift
+func didRotate(rotation: CGFloat, velocity: CGFloat) {
+    // Called when pinched
+}
+```
+### Description
+
+------
+
+### `func didLongPress()`
+### Available
+iOS
+### Examples
+```swift
+func didLongPress() {
+    // Called when long pressed
+}
+```
+### Description
+
+------
+
+### `func didClick()`
+### Available
+OSX
+### Examples
+```swift
+func didClick() {
+    // Called when clicked
+}
+```
+### Description
+
+------
+
+### `func didRelease()`
+### Available
+OSX
+### Examples
+```swift
+func didRelease() {
+    // Called when released
+}
+```
+### Description
+
+------
+
+### `func didDrag()`
+### Available
+OSX
+### Examples
+```swift
+func didDrag() {
+    // Called when dragged
+}
+```
+### Description
+
+------
+
+### `func didMove()`
+### Available
+OSX
+### Examples
+```swift
+func didMove() {
+    // Called when moved
+}
+```
+### Description
+
+------
+
+### `func didMagnify(magnification: CGFloat)`
+### Available
+OSX
+### Examples
+```swift
+func didMagnify(magnification: CGFloat) {
+    // Called when magnified
+}
+```
+### Description
+
+------
+
+### `func didRotate(rotation: CGFloat, inDegrees: CGFloat)`
+### Available
+OSX
+### Examples
+```swift
+func didRotate(rotation: CGFloat, inDegrees: CGFloat) {
+    // Called when rotated
+}
+```
+### Description
+
+------
+
+### `func didPress()`
+### Available
+OSX
+### Examples
+```swift
+func didPress() {
+    // Called when pressed
+}
+```
+### Description
+
+------
+
+### `func didScroll(x: CGFloat, y: CGFloat)`
+### Available
+OSX
+### Examples
+```swift
+func didScroll(x: CGFloat, y: CGFloat) {
+    // Called when scrolled
+}
+```
+### Description
+
+------
