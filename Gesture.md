@@ -1,4 +1,11 @@
 # Gesture
+- [fingerPressed](https://github.com/natmark/ProcessingKit/wiki/Gesture#fingerpressed-bool)
+- [touchX](https://github.com/natmark/ProcessingKit/wiki/Gesture#touchx-cgfloat)
+- [touchY](https://github.com/natmark/ProcessingKit/wiki/Gesture#touchy-cgfloat)
+- [touches](https://github.com/natmark/ProcessingKit/wiki/Gesture#touches-setcgpoint-)
+- [mousePressed](https://github.com/natmark/ProcessingKit/wiki/Gesture#mousepressed-bool)
+- [mouseX](https://github.com/natmark/ProcessingKit/wiki/Gesture#mousex-cgfloat)
+- [mouseY](https://github.com/natmark/ProcessingKit/wiki/Gesture#mousey-cgfloat)
 
 ### `fingerPressed: Bool`
 ### Available
