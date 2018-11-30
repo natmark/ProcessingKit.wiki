@@ -1,2 +1,12 @@
 ## References
-- [Structure](https://github.com/natmark/ProcessingKit/wiki/Structure)
+- [Color](https://github.com/natmark/ProcessingKit/wiki/Color)
+- [Constants](https://github.com/natmark/ProcessingKit/wiki/Constants)
+- [Date](https://github.com/natmark/ProcessingKit/wiki/Date)
+- [Frame](https://github.com/natmark/ProcessingKit/wiki/Frame)
+- [Gesture](https://github.com/natmark/ProcessingKit/wiki/Gesture)
+- [Loop](https://github.com/natmark/ProcessingKit/wiki/Loop)
+- [Shape](https://github.com/natmark/ProcessingKit/wiki/Shape)
+- [Text](https://github.com/natmark/ProcessingKit/wiki/Text)
+- [Transform](https://github.com/natmark/ProcessingKit/wiki/Transform)
+- [Vertex](https://github.com/natmark/ProcessingKit/wiki/Vertex)
+- [Event](https://github.com/natmark/ProcessingKit/wiki/Event)
