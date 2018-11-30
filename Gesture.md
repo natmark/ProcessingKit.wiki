@@ -6,6 +6,21 @@
 - [mousePressed](https://github.com/natmark/ProcessingKit/wiki/Gesture#mousepressed-bool)
 - [mouseX](https://github.com/natmark/ProcessingKit/wiki/Gesture#mousex-cgfloat)
 - [mouseY](https://github.com/natmark/ProcessingKit/wiki/Gesture#mousey-cgfloat)
+- [func didTap()]()
+- [func didRelease()]()
+- [func didDrag()]()
+- [func didSwipe()]()
+- [func didPinch()]()
+- [func didRotate()]()
+- [func didLongPress()]()
+- [func didClick()]()
+- [func didRelease()]()
+- [func didDrag()]()
+- [func didMove()]()
+- [func didMagnify()]()
+- [func didRotate()]()
+- [func didPress()]()
+- [func didScroll()]()
 
 ---
 
@@ -115,3 +130,34 @@ func draw() {
 ### Description
 
 ------
+
+### `func didTap()`
+### Available
+OSX
+### Examples
+```swift
+func draw() {
+    if mousePressed {
+        ellipse(mouseX, mouseY, 10, 10)
+    }
+}
+```
+### Description
+
+------
+
+- [didTap()]()
+- [didRelease()]()
+- [didDrag()]()
+- [didSwipe()]()
+- [didPinch()]()
+- [didRotate()]()
+- [didLongPress()]()
+- [didClick()]()
+- [didRelease()]()
+- [didDrag()]()
+- [didMove()]()
+- [didMagnify()]()
+- [didRotate()]()
+- [didPress()]()
+- [didScroll()]()
