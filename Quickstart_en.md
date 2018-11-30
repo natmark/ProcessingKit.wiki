@@ -8,29 +8,29 @@ This guide is a Quickstart tutorial for getting up to use ProcessingKit.
 <img src="https://user-images.githubusercontent.com/8342213/49272277-54df2180-f4b4-11e8-95cb-cba15d04ad4d.png" width="50%">
 
 ## Install ProcessingKit via CocoaPods
-ProcessingKitは、[Carthage](https://github.com/Carthage/Carthage)もしくは[CocoaPods](https://github.com/CocoaPods/CocoaPods)を利用してダウンロード可能です。
-このチュートリアルではCocoaPodsを利用します。
+ProcessingKit is compatible with [Carthage](https://github.com/Carthage/Carthage) and[CocoaPods](https://github.com/CocoaPods/CocoaPods). You can install ProcessingKit using these package manager.
+This tutorial will use CocoaPods.
 
-### CocoaPodsをインストールする
-`RubyGems` を用いてインストールすることが可能です
+### Install CocoaPods
+Using `RubyGems` to install CocoaPods.
 
 ```zsh
 $ sudo gem install cocoapods
 ```
 
-### Podfileを生成する
-プロジェクトファイル(例では `ProcessingKitWiki` というプロジェクト名)と同じ階層に`Podfile` というファイルを生成します。
+### Generate `Podfile`
+Run `pod init` command in project root directory.
 ```zsh
 $ ls
 ProcessingKitWiki         ProcessingKitWiki.xcodeproj
 
-$ pod init # Podfileを生成する
+$ pod init # Generate Podfile automatically
 $ ls
 Podfile                    ProcessingKitWiki
 ProcessingKitWiki.xcodeproj
 ```
 
-Podfileの中身は以下のようにします
+Add `pod "ProcessingKit"` into your `Podfile`
 
 ``` ruby
 # Uncomment the next line to define a global platform for your project
@@ -41,12 +41,12 @@ target 'ProcessingKitWiki' do
   use_frameworks!
 
   # Pods for ProcessingKitWiki
-  pod "ProcessingKit"  # この行を追加
+  pod "ProcessingKit"  # Add this line
 end
 ```
 
-### CocoaPods経由でProcessingKitをインストールする
-`pod install` コマンドを用いて、ProcessingKitをインストールします。
+### Install ProcessingKit using CocoaPods
+Run `pod install` to install ProcessingKit.
 ```zsh
 $ pod install
 Analyzing dependencies
@@ -60,7 +60,7 @@ Sending stats
 Pod installation complete! There is 1 dependency from the Podfile and 1 total pod installed.
 ```
 
-`pod install` の後にディレクトリを確認すると
+After running `pod install`. `Podfile.lock`, `Pods` and `ProcessingKitWiki.xcworkspace` are generated.
 ```zsh
 $ ls
 Podfile                       ProcessingKitWiki
@@ -68,15 +68,15 @@ Podfile.lock                  ProcessingKitWiki.xcodeproj
 Pods                          ProcessingKitWiki.xcworkspace
 ```
 
-`.xcworkspace` というファイルができているので、このファイルを開いてXcodeを立ち上げます。
+Open `.xcworkspace` file then lunch Xcode. 
 <img src="https://user-images.githubusercontent.com/8342213/49273536-a1c4f700-f4b8-11e8-8316-4741cb7a2198.png" width="50%">
 
-## ProcessingKitを使って、図形を描画する
-Xcodeの File->New->File から新規のSwiftファイルを生成します。
+## Draw shape using ProcessingKit
+Create New Swift file from Xcode->File->New->File.
 
 <img src="https://user-images.githubusercontent.com/8342213/49273812-84dcf380-f4b9-11e8-9a16-90413e4becc8.png" width="50%">
 
-`ProcessingKit` をimportして、`ProcessingView` を継承したクラスを作成します。
+import `ProcessingKit` and create custom class inherits from ProcessingView.
 
 ```Swift
 import ProcessingKit
@@ -85,23 +85,23 @@ class SampleView: ProcessingView {
 }
 ```
 
-作成したクラスに `setup()` メソッド と `draw()` メソッドを実装します
+Implement `setup()` and `draw()` methods.
 
 ```Swift
 import ProcessingKit
 
 class SampleView: ProcessingView {
   func setup() {
-    // setupにはViewの生成時に1度だけ実行させる処理を書きます
+    // The setup() function is run once, when the view instantiated.
   }
   
   func draw() {
-    // drawには毎フレーム実行させる処理を書きます
+    // Called directly after setup(), the draw() function continuously executes the lines of code contained inside its block until the program is stopped or noLoop() is called.
   }
 }
 ```
 
-半径50の赤色の円を(x: 100, y: 100)に描画します
+Draw a red circle with redius 50 on (x: 100, y: 100).
 ```Swift
 import ProcessingKit
 
@@ -116,7 +116,7 @@ class SampleView: ProcessingView {
 }
 ```
 
-作成した`SampleView`を画面に表示します。`ViewController.swift`を開いて
+Open `ViewController.swift`.
 
 ```Swift
 import UIKit
@@ -127,18 +127,19 @@ class ViewController: UIViewController {
         super.viewDidLoad()
         // Do any additional setup after loading the view, typically from a nib.
 
-        let sampleView = SampleView(frame: self.view.frame) //この行を追加
-        self.view.addSubview(sampleView) //この行を追加
+        let sampleView = SampleView(frame: self.view.frame) // Add this line
+        self.view.addSubview(sampleView) // Add this line
     }
 
 
 }
 ```
-上記のように、`sampleView` のインスタンスを生成して`addSubView`します。
+Instantiate `sampleView` and `addSubView`.
 
-## iOSプロジェクトを実行する
-XcodeからProduct->Runすると、アプリを実行できます。
+## Run iOS Project
+Run iOS Project from Xcode->Product->Run.
 
 <img src="https://user-images.githubusercontent.com/8342213/49275329-57467900-f4be-11e8-9fc1-c6103e5175bc.png" width="30%">
 
-(x:100, y:100) の地点に半径50の赤い円が表示できました。
+
+A red circle with a radius of 50 is drew at the point of (x: 100, y: 100).
