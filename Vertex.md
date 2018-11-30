@@ -1,7 +1,7 @@
 # Vertex
-- [beginShape()](https://github.com/natmark/ProcessingKit/wiki/Transform#pushmatrix)
-- [endShape()](https://github.com/natmark/ProcessingKit/wiki/Transform#popmatrix)
-- [vertex()](https://github.com/natmark/ProcessingKit/wiki/Transform#scale_-s-cgfloat)
+- [beginShape()](https://github.com/natmark/ProcessingKit/wiki/Vertex#beginshape_-kind-beginshapekind--none)
+- [endShape()](https://github.com/natmark/ProcessingKit/wiki/Vertex#endshape_-mode-endshapemode--none)
+- [vertex()](https://github.com/natmark/ProcessingKit/wiki/Vertex#vertex_-x-cgfloat-_-y-cgfloat)
 
 ---
 
