@@ -1,14 +1,14 @@
 # Shape
-- [point()]()
-- [line()]()
-- [rect()]()
-- [ellipse()]()
-- [arc()]()
-- [triangle()]()
-- [quad()]()
-- [curve()]()
-- [bezier()]()
-- [radians()]()
+- [point()](https://github.com/natmark/ProcessingKit/wiki/Shape#point_-x-cgfloat-_-y-cgfloat)
+- [line()](https://github.com/natmark/ProcessingKit/wiki/Shape#line_-x1-cgfloat-_-y1-cgfloat-_-x2-cgfloat-_-y2-cgfloat)
+- [rect()](https://github.com/natmark/ProcessingKit/wiki/Shape#rect_-x-cgfloat-_-y-cgfloat-_-width-cgfloat-_-height-cgfloat)
+- [ellipse()](https://github.com/natmark/ProcessingKit/wiki/Shape#ellipse_-x-cgfloat-_-y-cgfloat-_-width-cgfloat-_-height-cgfloat)
+- [arc()](https://github.com/natmark/ProcessingKit/wiki/Shape#arc_-x-cgfloat-_-y-cgfloat-_-radius-cgfloat-_-start-cgfloat-_-stop-cgfloat)
+- [triangle()](https://github.com/natmark/ProcessingKit/wiki/Shape#triangle_-x1-cgfloat-_-y1-cgfloat-_-x2-cgfloat-_-y2-cgfloat-_-x3-cgfloat-_-y3-cgfloat)
+- [quad()](https://github.com/natmark/ProcessingKit/wiki/Shape#quad_-x1-cgfloat-_-y1-cgfloat-_-x2-cgfloat-_-y2-cgfloat-_-x3-cgfloat-_-y3-cgfloat-_-x4-cgfloat-_-y4-cgfloat)
+- [curve()](https://github.com/natmark/ProcessingKit/wiki/Shape#curve_-cpx1-cgfloat-_-cpy1-cgfloat-_-x1-cgfloat-_-y1-cgfloat-_-x2-cgfloat-_-y2-cgfloat-_-cpx2-cgfloat-_-cpy2-cgfloat)
+- [bezier()](https://github.com/natmark/ProcessingKit/wiki/Shape#curve_-cpx1-cgfloat-_-cpy1-cgfloat-_-x1-cgfloat-_-y1-cgfloat-_-x2-cgfloat-_-y2-cgfloat-_-cpx2-cgfloat-_-cpy2-cgfloat)
+- [radians()](https://github.com/natmark/ProcessingKit/wiki/Shape#radians_-degrees-cgfloat---cgfloat)
 
 ---
 
