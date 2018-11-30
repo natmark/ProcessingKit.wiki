@@ -1,10 +1,10 @@
 # Transform
-- [pushMatrix()]()
-- [popMatrix()]()
-- [scale()]()
-- [shear()]()
-- [rotate()]()
-- [translate()]()
+- [pushMatrix()](https://github.com/natmark/ProcessingKit/wiki/Transform#pushmatrix)
+- [popMatrix()](https://github.com/natmark/ProcessingKit/wiki/Transform#popmatrix)
+- [scale()](https://github.com/natmark/ProcessingKit/wiki/Transform#scale_-s-cgfloat)
+- [shear()](https://github.com/natmark/ProcessingKit/wiki/Transform#shear_-anglex-cgfloat-_-angley-cgfloat)
+- [rotate()](https://github.com/natmark/ProcessingKit/wiki/Transform#rotate_-angle-cgfloat)
+- [translate()](https://github.com/natmark/ProcessingKit/wiki/Transform#translate_-x-cgfloat-_-y-cgfloat)
 
 ---
 
