@@ -1,4 +1,11 @@
 # Date
+- [millis()](https://github.com/natmark/ProcessingKit/wiki/Date#millis---int-)
+- [second()](https://github.com/natmark/ProcessingKit/wiki/Date#second---int-)
+- [minute()](https://github.com/natmark/ProcessingKit/wiki/Date#minute---int-)
+- [hour()](https://github.com/natmark/ProcessingKit/wiki/Date#hour---int-)
+- [day()](https://github.com/natmark/ProcessingKit/wiki/Date#day---int-)
+- [month()](https://github.com/natmark/ProcessingKit/wiki/Date#month---int-)
+- [year()](https://github.com/natmark/ProcessingKit/wiki/Date#year---int-)
 
 ### `millis() -> Int `
 ### Available
