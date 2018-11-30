@@ -71,7 +71,7 @@ Draws an ellipse.
 ### Available
 iOS, OSX
 ### Examples
-![]()
+![](https://user-images.githubusercontent.com/8342213/49290267-e9b04200-f4e9-11e8-8fd7-2391735fc18a.png)
 ```swift
 arc(50, 50, 20, 0, PI+QUARTER_PI)
 ```
@@ -84,7 +84,7 @@ Draws an arc.
 ### Available
 iOS, OSX
 ### Examples
-![]()
+![](https://user-images.githubusercontent.com/8342213/49290268-ea48d880-f4e9-11e8-9d6d-bcf062fef389.png)
 ```swift
 triangle(30, 75, 58, 20, 86, 75)
 ```
@@ -97,7 +97,7 @@ Draws a triangle.
 ### Available
 iOS, OSX
 ### Examples
-![]()
+![](https://user-images.githubusercontent.com/8342213/49290270-eae16f00-f4e9-11e8-8f34-7dde523c64d2.png)
 ```swift
 quad(38, 31, 86, 20, 69, 63, 30, 76)
 ```
@@ -110,7 +110,7 @@ Draws a triangle.
 ### Available
 iOS, OSX
 ### Examples
-![]()
+![](https://user-images.githubusercontent.com/8342213/49290271-eae16f00-f4e9-11e8-84a8-c8e05686a4e8.png)
 ```swift
 curve(5, 26, 73, 24, 73, 61, 15, 65)
 ```
@@ -123,7 +123,7 @@ Draws a curved line.
 ### Available
 iOS, OSX
 ### Examples
-![]()
+![](https://user-images.githubusercontent.com/8342213/49290263-e917ab80-f4e9-11e8-8112-8d01b98c1bf7.png)
 ```swift
 bezier(85, 20, 10, 10, 90, 90, 15, 80)
 ```
