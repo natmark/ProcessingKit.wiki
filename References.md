@@ -1,2 +1,2 @@
 ## References
-- [Structure](https://github.com/natmark/ProcessingKit/wiki/Reference---Structure)
+- [Structure](https://github.com/natmark/ProcessingKit/wiki/Structure)
