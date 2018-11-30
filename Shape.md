@@ -7,7 +7,7 @@
 - [triangle()](https://github.com/natmark/ProcessingKit/wiki/Shape#triangle_-x1-cgfloat-_-y1-cgfloat-_-x2-cgfloat-_-y2-cgfloat-_-x3-cgfloat-_-y3-cgfloat)
 - [quad()](https://github.com/natmark/ProcessingKit/wiki/Shape#quad_-x1-cgfloat-_-y1-cgfloat-_-x2-cgfloat-_-y2-cgfloat-_-x3-cgfloat-_-y3-cgfloat-_-x4-cgfloat-_-y4-cgfloat)
 - [curve()](https://github.com/natmark/ProcessingKit/wiki/Shape#curve_-cpx1-cgfloat-_-cpy1-cgfloat-_-x1-cgfloat-_-y1-cgfloat-_-x2-cgfloat-_-y2-cgfloat-_-cpx2-cgfloat-_-cpy2-cgfloat)
-- [bezier()](https://github.com/natmark/ProcessingKit/wiki/Shape#curve_-cpx1-cgfloat-_-cpy1-cgfloat-_-x1-cgfloat-_-y1-cgfloat-_-x2-cgfloat-_-y2-cgfloat-_-cpx2-cgfloat-_-cpy2-cgfloat)
+- [bezier()](https://github.com/natmark/ProcessingKit/wiki/Shape#bezier_-x1-cgfloat-_-y1-cgfloat-_-cpx1-cgfloat-_-cpy1-cgfloat-_-cpx2-cgfloat-_-cpy2-cgfloat-_-x2-cgfloat-_-y2-cgfloat)
 - [radians()](https://github.com/natmark/ProcessingKit/wiki/Shape#radians_-degrees-cgfloat---cgfloat)
 
 ---
