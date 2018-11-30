@@ -11,4 +11,3 @@
 - [Text](https://github.com/natmark/ProcessingKit/wiki/Text)
 - [Transform](https://github.com/natmark/ProcessingKit/wiki/Transform)
 - [Vertex](https://github.com/natmark/ProcessingKit/wiki/Vertex)
-- [Event](https://github.com/natmark/ProcessingKit/wiki/Event)
