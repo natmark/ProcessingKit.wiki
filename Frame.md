@@ -1,4 +1,9 @@
 # Frame
+- [frameRate](https://github.com/natmark/ProcessingKit/wiki/Frame#framerate-cgfloat)
+- [frameRate()](https://github.com/natmark/ProcessingKit/wiki/Frame#framerate_-fps-cgfloat)
+- [delay()](https://github.com/natmark/ProcessingKit/wiki/Frame#delaynaptime-int)
+- [width](https://github.com/natmark/ProcessingKit/wiki/Frame#width-cgfloat)
+- [height](https://github.com/natmark/ProcessingKit/wiki/Frame#height-cgfloat)
 
 ### `frameRate: CGFloat`
 ### Available
