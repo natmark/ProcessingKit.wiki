@@ -1,4 +1,11 @@
 # Color
+- [background()](https://github.com/natmark/ProcessingKit/wiki/Color#background_-color-uicolor)
+- [clear()](https://github.com/natmark/ProcessingKit/wiki/Color#clear)
+- [fill()](https://github.com/natmark/ProcessingKit/wiki/Color#fill_-color-uicolor)
+- [stroke()](https://github.com/natmark/ProcessingKit/wiki/Color#stroke_-color-uicolor)
+- [strokeWeight()](https://github.com/natmark/ProcessingKit/wiki/Color#strokeweight_-weight-cgfloat)
+- [noFill()](https://github.com/natmark/ProcessingKit/wiki/Color#nofill)
+- [noStroke()](https://github.com/natmark/ProcessingKit/wiki/Color#nostroke)
 
 ### `background(_ color: UIColor)`
 ### `background(_ r: CGFloat, _ g: CGFloat, _ b: CGFloat, _ a: CGFloat = 255)`
