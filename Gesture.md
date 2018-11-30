@@ -7,6 +7,8 @@
 - [mouseX](https://github.com/natmark/ProcessingKit/wiki/Gesture#mousex-cgfloat)
 - [mouseY](https://github.com/natmark/ProcessingKit/wiki/Gesture#mousey-cgfloat)
 
+---
+
 ### `fingerPressed: Bool`
 ### Available
 iOS
