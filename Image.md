@@ -1,6 +1,6 @@
 # Image
-- [image()](https://github.com/natmark/ProcessingKit/wiki/Color#background_-color-uicolor)
-- [drawImage()](https://github.com/natmark/ProcessingKit/wiki/Color#clear)
+- [image()](https://github.com/natmark/ProcessingKit/wiki/Image#image_-img-uiimage-_-x-cgfloat-_-y-cgfloat)
+- [drawImage()](https://github.com/natmark/ProcessingKit/wiki/Image#drawimage-img-nsimage-_-x-cgfloat-_-y-cgfloat)
 
 ---
 
