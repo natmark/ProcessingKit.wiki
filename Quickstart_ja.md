@@ -7,7 +7,7 @@ Xcodeを開き、Create a New Xcode projectから、iOSプロジェクトを立�
 
 テンプレートは `Single View App` を利用します。
 
-## Carthageを利用してProcessingKitを導入する
+## CocoaPodsを利用してProcessingKitを導入する
 ProcessingKitは、[Carthage](https://github.com/Carthage/Carthage)もしくは[CocoaPods](https://github.com/CocoaPods/CocoaPods)を利用してダウンロード可能です。
 このチュートリアルではCocoaPodsを利用します。
 
